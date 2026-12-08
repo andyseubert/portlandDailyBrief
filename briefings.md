@@ -2,6 +2,7 @@
 
 AI-assisted review drafts; editorial approval pending. Historical forecasts describe the time checked. Corrections and earlier versions remain in Git history.
 
+- [2026-12-08](posts/2026-12-08.md) · [HTML](posts/2026-12-08.html)
 - [2026-12-07](posts/2026-12-07.md) · [HTML](posts/2026-12-07.html)
 - [2026-12-06](posts/2026-12-06.md) · [HTML](posts/2026-12-06.html)
 - [2026-12-05](posts/2026-12-05.md) · [HTML](posts/2026-12-05.html)
